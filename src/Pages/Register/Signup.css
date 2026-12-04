@@ -1,0 +1,239 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+.signup-container {
+  min-height: 100vh;
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 40px 20px;
+
+  background:
+    linear-gradient(
+      rgba(5, 8, 10, 0.88),
+      rgba(5, 8, 10, 0.94)
+    ),
+    url("https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=1800&q=85");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  font-family: Arial, sans-serif;
+}
+
+
+.signup-box {
+  width: 100%;
+  max-width: 470px;
+
+  padding: 40px;
+
+  background: rgba(13, 16, 18, 0.96);
+
+  border: 1px solid #d4af37;
+  border-radius: 16px;
+
+  box-shadow:
+    0 0 25px rgba(212, 175, 55, 0.12),
+    0 15px 45px rgba(0, 0, 0, 0.5);
+
+  text-align: center;
+}
+
+
+.signup-box h1 {
+  color: #e9c45b;
+
+  font-family: Georgia, serif;
+  font-size: 36px;
+
+  margin-bottom: 10px;
+}
+
+
+.signup-box p {
+  color: #b8c0c8;
+  font-size: 15px;
+  line-height: 1.6;
+
+  margin-bottom: 28px;
+}
+
+
+.signup-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+
+.signup-box input {
+  width: 100%;
+  min-height: 52px;
+
+  padding: 14px 16px;
+
+  background: #0b1013;
+  color: #ffffff;
+
+  border: 1px solid #8d712d;
+  border-radius: 8px;
+
+  font-size: 15px;
+
+  outline: none;
+
+  transition: 0.3s ease;
+}
+
+
+.signup-box input::placeholder {
+  color: #9ba3ad;
+}
+
+
+.signup-box input:focus {
+  border-color: #f1cf69;
+
+  box-shadow:
+    0 0 0 3px rgba(212, 175, 55, 0.12);
+}
+
+
+.signup-box button {
+  width: 100%;
+  min-height: 52px;
+
+  padding: 14px;
+
+  background: linear-gradient(
+    135deg,
+    #f4d477,
+    #d4af37
+  );
+
+  color: #111111;
+
+  border: none;
+  border-radius: 8px;
+
+  font-size: 17px;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+
+.signup-box button:hover {
+  background: linear-gradient(
+    135deg,
+    #ffe9a0,
+    #e2bd4c
+  );
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 8px 20px rgba(212, 175, 55, 0.2);
+}
+
+
+.login-text {
+  margin-top: 25px;
+
+  color: #b8c0c8;
+  font-size: 14px;
+}
+
+.login-text a {
+  color: #e9c45b;
+
+  font-weight: bold;
+  text-decoration: none;
+
+  transition: 0.3s;
+}
+
+.login-text a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+
+@media (max-width: 768px) {
+  .signup-container {
+    padding: 30px 20px;
+  }
+
+  .signup-box {
+    max-width: 440px;
+    padding: 35px 28px;
+  }
+
+  .signup-box h1 {
+    font-size: 32px;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .signup-container {
+    padding: 20px 14px;
+  }
+
+  .signup-box {
+    padding: 28px 20px;
+    border-radius: 12px;
+  }
+
+  .signup-box h1 {
+    font-size: 28px;
+  }
+
+  .signup-box p {
+    font-size: 13px;
+    margin-bottom: 22px;
+  }
+
+  .signup-box form {
+    gap: 14px;
+  }
+
+  .signup-box input {
+    min-height: 50px;
+    padding: 13px;
+    font-size: 16px;
+  }
+
+  .signup-box button {
+    min-height: 50px;
+    font-size: 16px;
+  }
+
+  .login-text {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+}
+
+
+@media (max-width: 350px) {
+  .signup-box {
+    padding: 24px 15px;
+  }
+
+  .signup-box h1 {
+    font-size: 25px;
+  }
+}

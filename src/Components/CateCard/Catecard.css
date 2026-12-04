@@ -1,0 +1,81 @@
+#all-card{
+    flex-wrap: wrap;
+    display: flex;
+    flex-direction: row;
+    padding: 80px;
+    justify-content: space-around;
+    
+}
+
+
+.first-card {
+    width: 260px;
+    padding: 15px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+    text-align: center;
+    transition: 0.3s;
+    margin: 20px;
+}
+
+.first-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 5px rgb(245, 245, 29);
+}
+
+.first-card img {
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+}
+.second-card{
+      width: 260px;
+    padding: 15px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+    text-align: center;
+    transition: 0.3s;
+    margin: 20px;
+}
+.second-card img {
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+}
+.second-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 5px rgb(245, 245, 29);
+}
+.third-card{
+    width: 260px;
+    padding: 15px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+    text-align: center;
+    transition: 0.3s;
+    margin: 20px;
+}
+.third-card img{
+     height: 150px;
+    width: 150px;
+    object-fit: cover;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+}
+.third-card:hover{
+ transform: translateY(-8px);
+    box-shadow: 0 8px 5px rgb(245, 245, 29);   
+}

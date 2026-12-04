@@ -1,0 +1,13 @@
+.luxury-line {
+  border: none;
+  height: 2px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    #c6a45c,
+    #f5e6b8,
+    #c6a45c,
+    transparent
+  );
+  margin: 30px 0;
+}
